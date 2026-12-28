@@ -71,6 +71,62 @@ export const PROJECTS: ProjectItem[] = [
     // Add verified application screenshots under /public/assets/ and list them here.
     screenshots: [],
   },
+  {
+    id: 'insightforge',
+    name: 'InsightForge',
+    category: 'Business Performance & Decision Intelligence Platform',
+    projectType: 'Personal Project',
+    liveUrl: 'https://insightforge-ten.vercel.app/',
+    githubUrl: 'https://github.com/aayushchandhok19/InsightForge',
+    summary:
+      'InsightForge is a business intelligence and operational analytics platform designed to turn raw sales, inventory, supply chain, customer, HR and fulfillment datasets into evidence-based diagnostics, validated forecasts, scenario simulations and executive reports.',
+    detailedOverview:
+      'Built as a personal analytics platform focused on operational decision-making, InsightForge ingests CSV, XLSX and XLS spreadsheets, audits data quality while keeping original files immutable, and computes dynamic metrics across six business domains. It also supports chronological 80/20 validated forecasting, interactive what-if scenario modeling and structured exports for Power BI and Excel.',
+    objectives: [
+      'Transform raw operational spreadsheets (CSV, XLSX, XLS) into structured, evidence-based business diagnostics.',
+      'Audit missing cells, duplicates, inconsistent casing and IQR outliers while preserving original uploaded files.',
+      'Evaluate forecasting models with chronological 80/20 validation reporting MAE, RMSE, MAPE and R².',
+      'Generate practical executive deliverables including Power BI Star Schema tables, Excel formula workbooks and PDF reports.',
+    ],
+    keyFeatures: [
+      'Six analytics modules: Sales & Revenue Ops, Inventory (ABC/XYZ & DIO), Supply Chain (OTIF), Customer Retention (RFM), HR & Operations, and Predictive Scenarios.',
+      'Business Problem Solver that validates dataset columns first and calculates root-cause breakdowns without fabricating missing data.',
+      'Forecasting and analytics suite covering chronological 80/20 validation, OLS regression, logistic churn risk and K-Means clustering.',
+      'Exports covering 5 Power BI Star Schema blueprints (Power Query M & DAX), 10-sheet Excel workbooks with live formulas and 15-section management PDFs.',
+    ],
+    highlights: [
+      'Business Performance & Decision Intelligence',
+      'Data Quality Auditing & Cleaning',
+      'Sales, Inventory & Supply Chain Analytics',
+      'Customer Retention & RFM Analysis',
+      'Validated Demand Forecasting (80/20 Split)',
+      'Power BI & Excel Report Exports',
+    ],
+    verifiedTechnologies: [
+      'React',
+      'TypeScript',
+      'Tailwind CSS',
+      'Vite',
+      'Recharts',
+      'Express',
+      'PostgreSQL',
+      'ExcelJS & SheetJS',
+      'jsPDF',
+      'PapaParse',
+      'GitHub (Source Control)',
+      'Vercel (Deployment)',
+    ],
+    indicators: [
+      'Sales & Revenue',
+      'Inventory',
+      'Supply Chain',
+      'Customer Retention',
+      'HR & Operations',
+      'Demand Forecasting',
+    ],
+    // Add verified application screenshots under /public/assets/ and list them here.
+    screenshots: [],
+  },
 ];
 
 export const UPCOMING_PROJECT_TRACKS: UpcomingProjectTrack[] = [

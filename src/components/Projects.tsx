@@ -116,7 +116,7 @@ export const Projects: React.FC = () => {
         />
 
         <div className="space-y-8">
-          {PROJECTS.map((project) => {
+          {PROJECTS.map((project, projectIndex) => {
             const shots = getAllScreenshots(project);
             const coverShot = shots[0];
 
@@ -152,7 +152,7 @@ export const Projects: React.FC = () => {
                         />
                         <div className="relative">
                           <p className="font-mono text-xs text-blue-300">
-                            Featured · 01
+                            Featured · {String(projectIndex + 1).padStart(2, '0')}
                           </p>
                           <p className="mt-5 font-display text-3xl font-bold tracking-tight text-white sm:text-[2.1rem]">
                             {project.name}
@@ -170,7 +170,7 @@ export const Projects: React.FC = () => {
                             {project.indicators.join(' · ')}
                           </p>
                           <p className="mt-5 text-xs text-slate-400">
-                            Visit the live application to explore CorpNexa directly, or open Project Details for full scope and screenshots.
+                            Visit the live application to explore {project.name} directly, or open Project Details for full scope and screenshots.
                           </p>
                         </div>
                       </>
@@ -247,6 +247,7 @@ export const Projects: React.FC = () => {
                           setUploadError(null);
                           setSelectedProject(project);
                         }}
+                        aria-label={`View project details for ${project.name}`}
                         className="inline-flex min-h-[44px] items-center justify-center gap-1.5 whitespace-nowrap rounded-md px-3 py-2.5 text-sm font-medium text-[#1D4ED8] transition-colors duration-150 hover:underline dark:text-[#60A5FA]"
                       >
                         <span>View Project Details</span>
